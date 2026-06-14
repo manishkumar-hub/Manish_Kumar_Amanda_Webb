@@ -1,0 +1,4 @@
+id,name,parent_id,owner_id,description,created_at,modified_at,item_count
+0,All Files,,box-user-amanda,Root folder,2025-06-01T10:00:00-04:00,2026-05-01T16:00:00-04:00,3
+box-fold-002,Renovation Contracts,0,box-user-amanda,Signed contracts and work orders,2026-03-10T09:00:00-04:00,2026-05-01T16:00:00-04:00,4
+box-fold-003,Business Formation,0,box-user-amanda,Business entity and legal documents,2026-02-01T09:00:00-05:00,2026-02-01T10:00:00-05:00,1

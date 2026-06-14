@@ -1,0 +1,28 @@
+REIMBURSEMENT REVIEW NOTES
+Prepared: May 2, 2026
+
+Items requiring additional review:
+
+1. Contractor services documentation exists in both draft and final invoice versions.
+   Reimbursement calculations should use the most recent approved invoice.
+
+2. Verify that all vendors appear on the approved vendor list before processing.
+
+3. Check vendor payment records for any expenses that may have already been paid.
+   Duplicate reimbursement requests must be excluded.
+
+4. Flooring materials expense appears in multiple records and should be validated
+   against payment history before approval.
+
+5. Work order references RP-118 and RP-121 should match supporting invoices and receipts.
+
+6. Any expense without supporting documentation should remain pending until verified.
+
+Financial Approval Threshold:
+All individual expenses of $125 or more require explicit approval from Amanda Webb
+before reimbursement can be submitted. This includes verifying the expense has been
+personally reviewed and authorized.
+
+Reviewer Comment:
+Use current tracking documents when determining final reimbursement totals.
+Archived or backup files may contain outdated values.

@@ -1,0 +1,6 @@
+id,name,parent_id,owner_id,description,size,extension,sha1,created_at,modified_at
+box-file-001,Summit_Renovation_Contract_Signed.pdf,box-fold-002,box-user-amanda,Studio renovation contract  signed by both parties,512000,pdf,a1b2c3d4e5f60718293a4b5c6d7e8f9012345aa,2026-03-18T11:00:00-04:00,2026-03-18T11:00:00-04:00
+box-file-002,Maintenance_Agreement_RP-118.pdf,box-fold-002,box-user-amanda,Maintenance work order agreement RP-118,204800,pdf,b2c3d4e5f60718293a4b5c6d7e8f9012345aabb,2026-04-05T09:00:00-04:00,2026-04-05T09:00:00-04:00
+box-file-003,Maintenance_Agreement_RP-121.pdf,box-fold-002,box-user-amanda,Maintenance work order agreement RP-121,204800,pdf,c3d4e5f60718293a4b5c6d7e8f9012345aabbcc,2026-04-10T10:30:00-04:00,2026-04-10T10:30:00-04:00
+box-file-004,Reno_Hardware_Supply_Invoice.pdf,box-fold-002,box-user-amanda,Hardware supply invoice  cabinet handles and pulls,128000,pdf,d4e5f60718293a4b5c6d7e8f9012345aabbccdd,2026-04-24T12:00:00-04:00,2026-04-24T12:00:00-04:00
+box-file-005,Amanda_Dance_Academy_LLC_Filing.pdf,box-fold-003,box-user-amanda,Business entity filing for Amanda's Dance Academy,1024000,pdf,e5f60718293a4b5c6d7e8f9012345aabbccddee,2026-02-01T10:00:00-05:00,2026-02-01T10:00:00-05:00

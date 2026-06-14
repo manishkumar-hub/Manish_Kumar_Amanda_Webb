@@ -1,0 +1,2 @@
+id,name,login,role,status,language,timezone,space_amount,space_used,max_upload_size,job_title,phone,created_at
+box-user-amanda,Amanda Webb,amanda.webb.dance@gmail.com,user,active,en,America/New_York,107374182400,524288000,5368709120,Dance Instructor & Registered Nurse,+1-610-555-0188,2025-06-01T10:00:00-04:00

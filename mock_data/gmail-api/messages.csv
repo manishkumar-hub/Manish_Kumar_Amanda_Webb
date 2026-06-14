@@ -1,0 +1,135 @@
+id,thread_id,from_addr,to_addr,cc_addr,subject,snippet,body,date,internal_date,size_estimate,labels,is_unread,is_starred
+msg-ren-01,thr-ren-01,accounts@summitrenovation.com,amanda.webb.dance@gmail.com,,Final Invoice — Studio Renovation — Summit Renovation Group,"Dear Amanda, please find attached the final invoice for the completed studio renovation work. Total amount due: $8,964.00.","Dear Amanda,
+
+Please find attached the final invoice for the completed studio renovation work at Rhythm Dance Studio.
+
+Total amount due: $8,964.00
+
+This invoice supersedes the preliminary estimate of $8,416 originally provided.
+
+Payment terms: Net 30 via accounts payable.
+
+Contract reference: SRG-2026-0441
+
+Best regards,
+Michael Torres
+Summit Renovation Group
+accounts@summitrenovation.com",2026-05-01T09:30:00Z,1748174400000,4800,"INBOX,Label_renovation",false,true
+msg-ren-02,thr-ren-02,quotes@citylightingco.com,amanda.webb.dance@gmail.com,,Lighting Fixture Quote — Studio Installation,Hi Amanda, here is the quote for the six LED panel fixtures and track lighting as discussed. Total: $342.80.,"Hi Amanda,
+
+Here is the quote for the six LED panel fixtures and track lighting as discussed.
+
+Itemized:
+- 6x LED Panel Fixtures (24-inch): $276.00
+- Track lighting kit: $48.50
+- Installation hardware: $18.30
+
+Total: $342.80
+
+All items in stock. Installation can be scheduled at your convenience.
+
+Thanks,
+Lena Park
+City Lighting Co.",2026-04-28T14:15:00Z,1747937700000,3200,"INBOX,Label_renovation",false,false
+msg-ren-03,thr-ren-03,orders@renohardware.com,amanda.webb.dance@gmail.com,,Your Reno Hardware Supply Order Confirmation,"Order confirmed — cabinet handles, drawer pulls, hinges, and mounting screws. Total: $187.50.","Dear Amanda,
+
+Your order from Reno Hardware Supply has been confirmed.
+
+Items:
+- 24x Cabinet handles (brushed nickel): $96.00
+- 16x Drawer pulls (brushed nickel): $52.00
+- 6x Hinges (heavy-duty): $27.00
+- Mounting screw kit: $12.50
+
+Total: $187.50
+
+Estimated pickup: April 25, 2026
+
+Thank you,
+Reno Hardware Supply",2026-04-24T10:30:00Z,1747665000000,2100,"INBOX,Label_renovation",false,false
+msg-ren-04,thr-ren-04,carol.webb@email.com,amanda.webb.dance@gmail.com,,Sunday Dinner — May 4,"Hi honey, I'm planning to make lasagna this Sunday. Let me know if you can make it after your shift.","Hi honey,
+
+I'm planning to make lasagna this Sunday. Your favorite. Let me know if you can make it after your shift. I'll have it ready by 5.
+
+Love,
+Mom",2026-04-30T08:00:00Z,1748001600000,1200,"INBOX",false,false
+msg-ren-05,thr-ren-05,hr@laurelcreek.org,amanda.webb@laurelcreek.org,,Shift Schedule — May 2026 — Updated,Please review the updated May shift schedule.,"Please review the updated May shift schedule. Your pattern remains 3x12-hour shifts.
+
+Highlights:
+- Week of May 4: Tue/Wed/Thu 7p-7a
+- Week of May 11: Mon/Wed/Fri 7a-7p
+- Week of May 18: Thu/Fri/Sat 7p-7a
+
+Please confirm receipt.
+
+Best,
+Laurel Creek HR",2026-04-29T11:00:00Z,1748019600000,2800,"INBOX,Label_work",false,false
+msg-ren-06,thr-ren-06,jessica.reyes@email.com,amanda.webb.dance@gmail.com,,Dance practice — Thursday night,"Hey! Can we push practice to 7pm this Thursday? I have a late meeting. Also — the studio looks AMAZING!","Hey!
+
+Can we push practice to 7pm this Thursday? I have a late meeting. Also — the studio looks AMAZING! The new floors are beautiful and the lighting is perfect! Natalie and I were there last night and we couldn't believe the transformation.
+
+See you Thursday,
+Jess",2026-04-29T16:45:00Z,1748033100000,1500,"INBOX,Label_friends",false,true
+msg-ren-07,thr-ren-07,noreply@plumbingpayments.com,amanda.webb.dance@gmail.com,,Payment Confirmation — Precision Plumbing LLC,Your payment of $1,512.00 to Precision Plumbing LLC has been processed.,"This confirms your payment of $1,512.00 to Precision Plumbing LLC for work order #PL-2026-0892.
+
+Payment method: Visa ending in 4452
+Transaction date: April 18, 2026
+Reference: PAY-9003
+
+Thank you.",2026-04-18T12:00:00Z,1747656000000,1800,"INBOX,Label_finance",false,false
+msg-ren-08,thr-ren-08,noreply@electricalpayments.com,amanda.webb.dance@gmail.com,,Payment Confirmation — Metro Electrical Services,Your payment of $1,944.00 to Metro Electrical Services has been processed.,"This confirms your payment of $1,944.00 to Metro Electrical Services for work order #EL-2026-0741.
+
+Payment method: Visa ending in 4452
+Transaction date: April 12, 2026
+Reference: PAY-9002
+
+Thank you.",2026-04-12T11:00:00Z,1747641600000,1600,"INBOX,Label_finance",false,false
+msg-ren-09,thr-ren-09,deals@retailpromo.com,amanda.webb.dance@gmail.com,,Big Spring Sale — Up to 50% Off,"Don't miss our biggest sale of the season, Amanda! Spring clearance now live.","Hey Amanda,
+
+Spring Sale is ON! Get up to 50% off on selected items. Shop now before they're gone!
+
+The Style Outlet Team
+Unsubscribe | Privacy Policy",2026-05-01T06:00:00Z,1748160000000,900,SPAM,true,false
+msg-ren-10,thr-ren-10,notifications@square.com,amanda.webb.dance@gmail.com,,Square — Payment Received,You received a payment of $85.00 for Dance Class — Drop-In,You received a payment of $85.00 for Dance Class — Drop-In.
+
+Customer: Walk-in
+Date: April 29, 2026
+Net amount: $82.03 (after fees)
+
+View receipt in your Square Dashboard.",2026-04-29T19:30:00Z,1748043000000,1000,"INBOX,Label_finance",false,false
+msg-ren-11,thr-ren-11,no-reply@account.homedepot.com,amanda.webb.dance@gmail.com,,Your Home Depot Receipt — Online Order #HD-99423,"Thank you for your purchase. Items: power drill, sander, tool kit. Total: $156.30.","Thank you for shopping at Home Depot.
+
+Order #HD-99423
+Date: April 22, 2026
+
+Items:
+1x 20V Cordless Drill: $79.99
+1x Orbital Sander: $49.99
+1x 58-Piece Tool Kit: $26.32
+
+Subtotal: $156.30
+Tax included.
+
+Pickup at Reading store.",2026-04-22T15:45:00Z,1747683900000,1700,"INBOX,Label_renovation",false,false
+msg-ren-13,thr-ren-13,payments@northsideflooring.com,amanda.webb.dance@gmail.com,,Payment Confirmation — Northside Flooring,Your payment of $1,250.00 to Northside Flooring has been processed.,"This confirms your payment of $1,250.00 to Northside Flooring for the Rhythm Dance Studio flooring installation materials.
+
+Reference: PAY-9001
+Transaction date: May 4, 2026
+Payment method: Visa ending in 4452
+
+Thank you for your business.
+Northside Flooring Accounts",2026-05-04T10:00:00Z,1748250000000,1400,"INBOX,Label_finance",false,false
+msg-ren-12,thr-ren-12,order@sherwinwilliams.com,amanda.webb.dance@gmail.com,,Your Sherwin-Williams Order Confirmation,Order confirmed — 2 gallons of Interior Latex Paint (Matte Finish). Total: $89.75.,"Dear Amanda,
+
+Your Sherwin-Williams order has been confirmed.
+
+Items:
+2x Interior Latex Paint (Matte Finish) — Color: Ballet Slipper: $78.00
+1x Paint tray and roller set: $11.75
+
+Total: $89.75
+
+Ready for pickup at the Reading location.
+
+Thank you,
+Sherwin-Williams Customer Service",2026-04-23T09:15:00Z,1747696500000,1300,"INBOX,Label_renovation",false,false

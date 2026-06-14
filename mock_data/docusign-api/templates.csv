@@ -1,0 +1,4 @@
+template_id,name,description,shared,owner_name,created_time
+tmpl-ren-contract,Studio Renovation Contract,Standard renovation contractor agreement with payment schedule,true,Amanda Webb,2026-03-01T09:00:00Z
+tmpl-ren-wo,Maintenance Work Order,Facility maintenance work order template,true,Amanda Webb,2026-03-01T09:00:00Z
+tmpl-ren-reimb,Reimbursement Submission Summary,Expense reimbursement summary for Laurel Creek approval,false,Amanda Webb,2026-05-01T10:00:00Z

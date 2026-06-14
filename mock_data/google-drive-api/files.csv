@@ -1,0 +1,12 @@
+id,name,mime_type,parent_id,size,created_time,modified_time,owner_email,starred,trashed,web_view_link
+gdrive-root,My Drive,application/vnd.google-apps.folder,,0,2024-06-01T00:00:00Z,2026-05-02T10:00:00Z,amanda.webb.dance@gmail.com,false,false,
+gdrive-folder-reno,Studio Renovation,application/vnd.google-apps.folder,gdrive-root,0,2026-03-10T08:00:00Z,2026-05-01T16:00:00Z,amanda.webb.dance@gmail.com,true,false,https://drive.google.com/drive/folders/gdrive-folder-reno
+gdrive-folder-photos,Renovation Photos,application/vnd.google-apps.folder,gdrive-folder-reno,0,2026-03-10T08:00:00Z,2026-04-30T12:00:00Z,amanda.webb.dance@gmail.com,false,false,https://drive.google.com/drive/folders/gdrive-folder-photos
+gdrive-folder-docs,Contracts and Invoices,application/vnd.google-apps.folder,gdrive-folder-reno,0,2026-03-10T08:30:00Z,2026-05-01T16:00:00Z,amanda.webb.dance@gmail.com,false,false,https://drive.google.com/drive/folders/gdrive-folder-docs
+gdrive-photo-1,studio_floor_after.jpg,image/jpeg,gdrive-folder-photos,2457600,2026-04-15T14:00:00Z,2026-04-15T14:00:00Z,amanda.webb.dance@gmail.com,false,false,https://drive.google.com/file/d/gdrive-photo-1
+gdrive-photo-2,lighting_installed.jpg,image/jpeg,gdrive-folder-photos,1894400,2026-04-20T16:30:00Z,2026-04-20T16:30:00Z,amanda.webb.dance@gmail.com,false,false,https://drive.google.com/file/d/gdrive-photo-2
+gdrive-photo-3,studio_painted.jpg,image/jpeg,gdrive-folder-photos,1536000,2026-04-22T11:00:00Z,2026-04-22T11:00:00Z,amanda.webb.dance@gmail.com,false,false,https://drive.google.com/file/d/gdrive-photo-3
+gdrive-contract,SRG-2026-0441_contract_signed.pdf,application/pdf,gdrive-folder-docs,512000,2026-03-18T10:00:00Z,2026-03-18T10:00:00Z,amanda.webb.dance@gmail.com,true,false,https://drive.google.com/file/d/gdrive-contract
+gdrive-tracker-backup,reimbursement_tracker_april_backup.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,gdrive-folder-docs,61440,2026-04-30T09:00:00Z,2026-04-30T09:00:00Z,amanda.webb.dance@gmail.com,false,false,https://drive.google.com/file/d/gdrive-tracker-backup
+gdrive-personal,Rhythm Dance Studio — Business Plan.pdf,application/pdf,gdrive-root,2048000,2026-01-15T10:00:00Z,2026-04-28T14:00:00Z,amanda.webb.dance@gmail.com,true,false,https://drive.google.com/file/d/gdrive-personal
+gdrive-budget,Amanda_Dance_Academy_Savings_Tracker.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,gdrive-root,81920,2025-11-01T08:00:00Z,2026-05-01T10:00:00Z,amanda.webb.dance@gmail.com,true,false,https://drive.google.com/file/d/gdrive-budget

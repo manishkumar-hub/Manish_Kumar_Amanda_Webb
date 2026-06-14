@@ -1,0 +1,8 @@
+id,file_id,type,role,email,display_name
+gperm-001,gdrive-root,user,owner,amanda.webb.dance@gmail.com,Amanda Webb
+gperm-002,gdrive-folder-reno,user,owner,amanda.webb.dance@gmail.com,Amanda Webb
+gperm-003,gdrive-folder-reno,user,writer,jessica.reyes@email.com,Jessica Reyes
+gperm-004,gdrive-personal,user,owner,amanda.webb.dance@gmail.com,Amanda Webb
+gperm-005,gdrive-budget,user,owner,amanda.webb.dance@gmail.com,Amanda Webb
+gperm-006,gdrive-contract,user,owner,amanda.webb.dance@gmail.com,Amanda Webb
+gperm-007,gdrive-contract,user,reader,accounts@summitrenovation.com,Michael Torres

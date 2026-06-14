@@ -1,0 +1,9 @@
+id,name,path_lower,path_display,is_folder,size,client_modified,rev
+dropbox-fold-1,Studio Renovation,/studio-renovation,/Studio Renovation,true,0,2026-04-30T14:00:00Z,
+dropbox-fold-2,Receipts,/studio-renovation/receipts,/Studio Renovation/Receipts,true,0,2026-04-30T14:00:00Z,
+dropbox-fold-3,Contracts,/studio-renovation/contracts,/Studio Renovation/Contracts,true,0,2026-04-30T14:00:00Z,
+dropbox-fold-4,Personal,/personal,/Personal,true,0,2026-05-01T08:00:00Z,
+dropbox-file-1,contractor_invoice_final.pdf,/studio-renovation/contracts/contractor_invoice_final.pdf,/Studio Renovation/Contracts/contractor_invoice_final.pdf,false,284000,2026-05-01T09:00:00Z,rev-dropbox-001
+dropbox-file-2,lighting_receipt.pdf,/studio-renovation/receipts/lighting_receipt.pdf,/Studio Renovation/Receipts/lighting_receipt.pdf,false,112000,2026-04-28T16:00:00Z,rev-dropbox-002
+dropbox-file-3,flooring_receipt_backup.jpeg,/studio-renovation/receipts/flooring_receipt_backup.jpeg,/Studio Renovation/Receipts/flooring_receipt_backup.jpeg,false,256000,2026-04-10T11:00:00Z,rev-dropbox-003
+dropbox-file-4,rhythm_dance_studio_logo.png,/personal/rhythm_dance_studio_logo.png,/Personal/rhythm_dance_studio_logo.png,false,512000,2026-03-20T15:00:00Z,rev-dropbox-005

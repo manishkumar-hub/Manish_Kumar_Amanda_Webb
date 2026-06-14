@@ -1,0 +1,14 @@
+{
+  "user": {
+    "displayName": "Amanda Webb",
+    "emailAddress": "amanda.webb.dance@gmail.com",
+    "permissionId": "perm-amanda"
+  },
+  "storageQuota": {
+    "limit": "16106127360",
+    "usage": "1283457024",
+    "usageInDrive": "1048576000",
+    "usageInDriveTrash": "0"
+  },
+  "maxUploadSize": "5368709120"
+}

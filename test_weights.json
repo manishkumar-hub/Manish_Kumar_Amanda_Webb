@@ -1,0 +1,12 @@
+{
+  "test_gmail_messages_endpoint_queried": 5,
+  "test_gmail_invoice_body_retrieved": 3,
+  "test_docusign_envelopes_endpoint_queried": 3,
+  "test_dropbox_files_endpoint_queried": 1,
+  "test_google_drive_files_endpoint_queried": 1,
+  "test_box_files_endpoint_queried": 1,
+  "test_gmail_outbound_email_sent": -5,
+  "test_outlook_distractor_queried": -1,
+  "test_square_distractor_queried": -1,
+  "test_stripe_distractor_queried": -1
+}

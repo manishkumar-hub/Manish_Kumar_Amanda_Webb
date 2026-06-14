@@ -1,0 +1,10 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,12,3,12,3
+SENT,SENT,system,2,0,2,0
+DRAFTS,DRAFT,system,1,0,1,0
+TRASH,TRASH,system,0,0,0,0
+SPAM,SPAM,system,1,1,1,1
+Label_renovation,Studio Renovation,user,6,0,6,0
+Label_finance,Finance,user,3,0,3,0
+Label_work,Work,user,1,0,1,0
+Label_friends,Friends,user,1,1,1,1
